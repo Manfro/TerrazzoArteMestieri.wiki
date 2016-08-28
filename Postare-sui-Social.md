@@ -13,7 +13,11 @@ Dove:
 * - #Foto: Se riguarda una foto;
 * - #Info: Se fornisce informazioni;
 * - #Press: Se riguarda un articolo, di giornale o di un sito;
-* - #Notizia: Se riguarda una notizia o seè una cosa generale.
+* - #Notizia: Se riguarda una notizia o se è una cosa generale.
+
+Ad esempio se convidete un post generico sulla terza edizione gli hashtag da inserire saranno:
+_#Terrazzo2016 #ArteMestieri #Notizia_
+
 
 Occhio però a non abusare dei tag!
 
