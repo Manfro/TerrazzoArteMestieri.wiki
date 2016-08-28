@@ -9,11 +9,11 @@ Per questa iniziativa è definito che i post sui social siano taggati (cioè dov
 Dove:
 * i primi due tag sono fissi, #Terrazzo2016 è variabile con #Terrazzo SOLO se ci si riferisce alle edizioni in generale;
 * #Categoria è la categoria del vostro post (non è obbligatoria ma se la inserite aiuta) che può essere:
-* * #Espositore: Se riguarda un espositore;
-* * #Foto: Se riguarda una foto;
-* * #Info: Se fornisce informazioni;
-* * #Press: Se riguarda un articolo, di giornale o di un sito;
-* * #Notizia: Se riguarda una notizia o seè una cosa generale.
+* - #Espositore: Se riguarda un espositore;
+* - #Foto: Se riguarda una foto;
+* - #Info: Se fornisce informazioni;
+* - #Press: Se riguarda un articolo, di giornale o di un sito;
+* - #Notizia: Se riguarda una notizia o seè una cosa generale.
 
 Occhio però a non abusare dei tag!
 
